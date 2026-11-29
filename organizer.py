@@ -1,9 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Nov 24 16:43:34 2026
 
-@author: bhoomika
-"""
 
 import os
 import shutil
